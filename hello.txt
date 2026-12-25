@@ -1,0 +1,67 @@
+Enterprise AI Assistant/
+│
+├── backend/
+│   │
+│   ├── app/
+│   │   ├── __init__.py
+│   │   ├── main.py
+│   │   │
+│   │   ├── core/
+│   │   │   ├── config.py
+│   │   │   └── logging.py
+│   │   │
+│   │   ├── api/
+│   │   │   ├── router.py
+│   │   │   └── endpoints/
+│   │   │       ├── health.py
+│   │   │       ├── chat.py
+│   │   │       └── model.py
+│   │   │
+│   │   ├── schemas/
+│   │   │   └── chat.py
+│   │   │
+│   │   └── services/
+│   │       ├── model_service.py
+│   │       └── chat_service.py
+│   │
+│   ├── training/
+│   │   ├── configs/
+│   │   │   └── training.yaml
+│   │   │
+│   │   ├── scripts/
+│   │   │   ├── download_model.py
+│   │   │   ├── prepare_dataset.py
+│   │   │   ├── train.py
+│   │   │   ├── evaluate.py
+│   │   │   └── export_model.py
+│   │   │
+│   │   └── notebooks/
+│   │       └── fine_tuning.ipynb
+│   │
+│   ├── datasets/
+│   │   ├── raw/
+│   │   ├── processed/
+│   │   ├── train/
+│   │   ├── validation/
+│   │   └── test/
+│   │
+│   ├── models/
+│   │   ├── base/
+│   │   ├── adapters/
+│   │   └── exported/
+│   │
+│   ├── evaluation/
+│   │   ├── metrics.py
+│   │   └── results/
+│   │
+│   ├── tests/
+│   │   ├── test_api.py
+│   │   └── test_model.py
+│   │
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── requirements.txt
+│   └── README.md
+│
+└── frontend/
+python -m uvicorn app.main:app --reload
